@@ -1,0 +1,11 @@
+fastapi>=0.103.0         # Modern, fast web framework for building APIs
+uvicorn>=0.23.2         # Lightning-fast ASGI server
+sqlalchemy>=2.0.20      # SQL toolkit and ORM
+psycopg2-binary>=2.9.7  # PostgreSQL adapter for Python
+python-dotenv>=1.0.0    # Environment variable management
+python-jose>=3.3.0      # JavaScript Object Signing and Encryption
+passlib[bcrypt]>=1.7.4  # Password hashing library
+bcrypt==4.1.3           # Modern password hashing (pinned for Python 3.13 compatibility)
+pydantic[email]>=2.3.0  # Data validation using Python type hints
+email-validator>=2.0.1  # Email validation library
+python-multipart>=0.0.6 # Multipart form data parsing
