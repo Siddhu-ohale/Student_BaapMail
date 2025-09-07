@@ -14,7 +14,7 @@ class Settings(BaseModel):
 	class Config:
 		case_sensitive = True
 
-@lru_cache()
+@lru_cache() 
 def get_settings():
 	return Settings()
 
